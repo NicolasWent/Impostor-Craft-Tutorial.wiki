@@ -16,3 +16,6 @@ If you need any help, feel free to join our discord: [https://discord.gg/Z23h2BZ
 3. Put ImpostCraft.jar plugin and all the dependencies inside of your plugin folder
 4. Start your server
 5. Enjoy
+
+# Table of content
+
