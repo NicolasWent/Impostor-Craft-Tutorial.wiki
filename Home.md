@@ -4,6 +4,8 @@ Welcome to the Impostor Craft wiki!
 
 You can find here how to setup everything about the plugin and how to use it.
 
+If you need any help, feel free to join our discord: [https://discord.gg/Z23h2BZ](https://discord.gg/Z23h2BZ)
+
 # Installation
 
 1. Download dependencies:
